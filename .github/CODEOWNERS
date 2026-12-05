@@ -2,7 +2,7 @@
 #
 # Two owners, because one is not enough to satisfy branch protection: GitHub
 # never lets a PR author approve their own PR, so with a single owner
-# "Require review from Code Owners" deadlocks every PR. @MrDClaudeBot is the
+# "Require review from Code Owners" deadlocks every PR. @oberijoe is the
 # second owner and approves what @mrdoodles raises.
 #
 # A CODEOWNERS entry only counts if that account has **write** access to the
@@ -11,14 +11,14 @@
 # protection is turned on. Check with:
 #   gh api repos/mrdoodles/podmangr/codeowners/errors
 
-*                    @mrdoodles @MrDClaudeBot @oberijoe
+*                    @mrdoodles @oberijoe
 
 # Application source — the whole TUI (containers / pods / logs / create).
-/src/                @mrdoodles @MrDClaudeBot @oberijoe
+/src/                @mrdoodles @oberijoe
 
 # Manifest + lockfile: dependency surface and reproducible builds.
-/Cargo.toml          @mrdoodles @MrDClaudeBot @oberijoe
-/Cargo.lock          @mrdoodles @MrDClaudeBot @oberijoe
+/Cargo.toml          @mrdoodles @oberijoe
+/Cargo.lock          @mrdoodles @oberijoe
 
 # CI / release workflows and this CODEOWNERS file itself.
-/.github/            @mrdoodles @MrDClaudeBot @oberijoe
+/.github/            @mrdoodles @oberijoe

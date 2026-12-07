@@ -111,4 +111,4 @@ Four colour schemes — `dark`, `light`, `solarized`, `gruvbox` — cycle with `
 
 ## License
 
-See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

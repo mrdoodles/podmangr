@@ -1,7 +1,7 @@
 # Contributing to podmangr
 
 podmangr is open source under the [Apache License 2.0](LICENSE). The copyright
-is held by OberiWorks Ltd and the contributors (see [NOTICE](NOTICE)).
+is held by Tim Preece (mrdoodles) and the contributors (see [NOTICE](NOTICE)).
 
 ## Sign off your commits
 

@@ -11,14 +11,14 @@
 # protection is turned on. Check with:
 #   gh api repos/mrdoodles/podmangr/codeowners/errors
 
-*                    @mrdoodles @oberijoe
+*                    @mrdoodles
 
 # Application source — the whole TUI (containers / pods / logs / create).
-/src/                @mrdoodles @oberijoe
+/src/                @mrdoodles
 
 # Manifest + lockfile: dependency surface and reproducible builds.
-/Cargo.toml          @mrdoodles @oberijoe
-/Cargo.lock          @mrdoodles @oberijoe
+/Cargo.toml          @mrdoodles
+/Cargo.lock          @mrdoodles
 
 # CI / release workflows and this CODEOWNERS file itself.
-/.github/            @mrdoodles @oberijoe
+/.github/            @mrdoodles

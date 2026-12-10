@@ -111,4 +111,4 @@ Four colour schemes — `dark`, `light`, `solarized`, `gruvbox` — cycle with `
 
 ## License
 
-See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).

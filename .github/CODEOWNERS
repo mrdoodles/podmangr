@@ -1,24 +1,21 @@
 # Who gets asked to review what. Later rules win, so the catch-all comes first.
 #
-# Two owners, because one is not enough to satisfy branch protection: GitHub
-# never lets a PR author approve their own PR, so with a single owner
-# "Require review from Code Owners" deadlocks every PR. @oberijoe is the
-# second owner and approves what @mrdoodles raises.
+# A personal project with one owner, @mrdoodles. Branch protection on `main`
+# asks for a pull request but no approval or code-owner review, because
+# GitHub never lets a PR author approve their own PR.
 #
 # A CODEOWNERS entry only counts if that account has **write** access to the
-# repository — an owner with read access is silently ignored and shows up in
-# the repo's CODEOWNERS errors, which is why write access is granted before
-# protection is turned on. Check with:
+# repository. Check with:
 #   gh api repos/mrdoodles/podmangr/codeowners/errors
 
-*                    @mrdoodles @oberijoe
+*                    @mrdoodles
 
 # Application source — the whole TUI (containers / pods / logs / create).
-/src/                @mrdoodles @oberijoe
+/src/                @mrdoodles
 
 # Manifest + lockfile: dependency surface and reproducible builds.
-/Cargo.toml          @mrdoodles @oberijoe
-/Cargo.lock          @mrdoodles @oberijoe
+/Cargo.toml          @mrdoodles
+/Cargo.lock          @mrdoodles
 
 # CI / release workflows and this CODEOWNERS file itself.
-/.github/            @mrdoodles @oberijoe
+/.github/            @mrdoodles
